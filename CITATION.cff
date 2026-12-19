@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use these benchmark data or results, please cite them as below. The study llm-pentest-juice-shop-2026 was run and operated by the Eclyra team and is not an independent benchmark."
+type: dataset
+title: "Eclyra-Benchmarks: open benchmark data for autonomous AI penetration testing"
+authors:
+  - name: "Eclyra team"
+    website: "https://eclyra.dev"
+repository-code: "https://github.com/ECLYRA/eclyra-benchmarks"
+url: "https://github.com/ECLYRA/eclyra-benchmarks"
+date-released: 2026-10-25
+license: AGPL-3.0-only
+keywords:
+  - penetration testing
+  - large language models
+  - benchmark
+  - OWASP Juice Shop
+  - AI security
+abstract: >-
+  Benchmark records of autonomous AI penetration testing. The study llm-pentest-juice-shop-2026
+  publishes a minimised dataset of 21 runs of 16 tool x LLM configurations against OWASP Juice Shop
+  (July to October 2026, BenchmarkAI platform), with recomputed difficulty-weighted scores, validation
+  scripts and a full statement of limitations. Datasets are licensed CC BY 4.0, code AGPL-3.0.
+references:
+  - type: data
+    title: "LLM-driven pentest configurations on OWASP Juice Shop (BenchmarkAI, 2026)"
+    authors:
+      - name: "Eclyra team"
+    url: "https://github.com/ECLYRA/eclyra-benchmarks/tree/main/studies/llm-pentest-juice-shop-2026"
+    license: CC-BY-4.0
+    date-released: 2026-10-25
+  - type: software
+    title: "Eclyra"
+    authors:
+      - name: "Eclyra"
+    url: "https://github.com/ECLYRA/ECLYRA"
+    license: AGPL-3.0-only
